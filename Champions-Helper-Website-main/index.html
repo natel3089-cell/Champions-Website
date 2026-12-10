@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Champions Helper: a free, unofficial fan-made team planner</title>
+  <meta name="description" content="A free, unofficial, fan-made app for Windows and Mac that suggests which Pokémon to bring, and in what order, against an opponent's team in Pokémon Champions.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#download">Champions Helper <small>REG M-D</small> <span>unofficial fan-made tool</span></a>
+    <nav aria-label="Sections">
+      <a class="tab" href="#download" data-tab="download">Download</a>
+      <a class="tab" href="#how-it-works" data-tab="how-it-works">Data &amp; analysis</a>
+      <a class="tab" href="#using-the-app" data-tab="using-the-app">Using the app</a>
+      <a class="tab" href="#about" data-tab="about">About</a>
+      <a class="tab" href="#legal" data-tab="legal">Legal &amp; credits</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ============================== DOWNLOAD ============================== -->
+  <section class="page" id="page-download">
+    <div class="hero">
+      <div>
+        <h1>Pick your four before the battle starts.</h1>
+        <p class="lead">Champions Helper is a free app for Windows and Mac for Pokémon Champions players. Enter your team and the opponent's six. It suggests which Pokémon to bring, which two to lead with, and your rough odds of winning.</p>
+        <div class="downloads">
+          <a class="download" href="downloads/Team-Planner.exe" download="Team Planner.exe">
+            Download for Windows
+            <small>Team Planner.exe · Windows 10 / 11 · 32 MB · no install needed</small>
+          </a>
+          <a class="download alt" href="downloads/Team-Planner-Mac.zip" download="Team-Planner-Mac.zip">
+            Download for Mac
+            <small>Team-Planner-Mac.zip · macOS · 19 MB · needs free Python 3 from python.org</small>
+          </a>
+        </div>
+        <p class="small muted">When you're online, the app checks for newer data each time it starts, so data updates arrive without a new download.</p>
+      </div>
+      <img src="images/2-team-preview.png" alt="The Team Preview tab: the player's team with L1, L2, B1 and B2 chips, the opponent's team with a recognised popular team banner, and the How to beat it and Their likely lead panels." width="1280" height="1010">
+    </div>
+
+    <div class="note">
+      <h2 class="note-title">First run on Windows</h2>
+      <p>The app isn't code-signed, so Windows may show "Windows protected your PC". Click <em>More info</em>, then <em>Run anyway</em>.</p>
+      <h2 class="note-title">First run on Mac</h2>
+      <ol>
+        <li>Install Python 3 from <a href="https://www.python.org/downloads/macos/" rel="noopener">python.org</a> (the macOS installer). You only need to do this once.</li>
+        <li>Open the zip, then double-click <em>Team Planner.command</em> in the <em>Team Planner</em> folder.</li>
+        <li>The launcher isn't signed, so macOS may block it the first time. On macOS 14 or older, right-click it and choose <em>Open</em>, then <em>Open</em>. On macOS 15 or newer, try to open it once, then go to <em>System Settings → Privacy &amp; Security</em> and click <em>Open Anyway</em>.</li>
+        <li>A Terminal window opens with the app. Leave it open while you use the app.</li>
+      </ol>
+      <p>On first start the app creates the folder <code>Documents/Champions Helper</code> and downloads the Pokémon data (about 12 MB). With no internet it uses the data built into the download and updates once you're online.</p>
+    </div>
+
+    <h2>What it does</h2>
+    <div class="cards">
+      <div class="card green"><h3>Picks your bring and leads</h3><p>Every one of your Pokémon is scored against every one of theirs. Each gets a chip: <span class="badge green">L1</span> <span class="badge green">L2</span> leads, <span class="badge green">B1</span> <span class="badge green">B2</span> back, <span aria-hidden="true" class="badge orange">–</span> bench, <span aria-hidden="true" class="badge red">✕</span> leave.</p></div>
+      <div class="card gold"><h3>How to beat their team</h3><p>If their six match a popular tournament team, it shows what has beaten that team, how it's really brought, and their most likely lead.</p></div>
+      <div class="card blue"><h3>Live calcs on the field</h3><p>Send in the Pokémon that are out. The four on-field matchups show OHKO / 2HKO / 3HKO chances and update on every switch.</p></div>
+      <div class="card orange"><h3>Win odds</h3><p>It simulates all 15 ways to bring 4 against their likely picks, then ranks them by estimated odds.</p></div>
+      <div class="card purple"><h3>Team builder</h3><p>Get your team graded in nine categories, see its weaknesses and gaps, and pick a two-Pokémon core to get ranked partners.</p></div>
+      <div class="card"><h3>Data updates on start</h3><p>When it starts, the app checks this project's data server for newer data. Everything else runs on your computer. It never connects to the game or to your game account. <a href="privacy.html">What it sends</a>.</p></div>
+    </div>
+
+    <p class="small muted" style="margin-top:18px">SHA-256 checksums, to check your download is genuine:<br>
+      Team Planner.exe: <code>f6cbbd4df79d3666183ea895af6060774008120e687d4213b68eb49797a3fb2e</code><br>
+      Team-Planner-Mac.zip: <code>85d348ae6be3a98e5686df1406c8872a29726000acafa09d182be231b60e2098</code></p>
+  </section>
+
+  <!-- ============================== DATA & ANALYSIS ============================== -->
+  <section class="page" id="page-how-it-works">
+    <h1>What data it uses and how it's analysed</h1>
+    <p class="lead">The app combines public community statistics, a damage calculator, real tournament results and its own battle simulation. Everything is stored in one local database file, <code>champions.db</code>, which you can browse and edit in the app's Data tab.</p>
+    <p>New versions of the data are published to the project's own server. When the app starts, it checks for a newer version. It downloads one only when the data has changed, checks that it isn't damaged, and keeps any sets you edited by hand.</p>
+
+    <h2>Where the data comes from</h2>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only">Data sources used by the app</caption>
+        <thead><tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Used for</th></tr></thead>
+        <tbody>
+          <tr><td>Usage statistics: how often each Pokémon, item, ability, spread and move is used</td><td><a href="https://www.smogon.com/stats/" rel="noopener">Smogon's monthly usage stats</a> (doubles and Battle Stadium singles, 1500+ rating)</td><td>The "most used set" assumed for each opponent, and how likely they are to bring each Pokémon</td></tr>
+          <tr><td>Base stats, types, moves, items and damage rules</td><td>The open-source <a href="https://github.com/smogon/damage-calc" rel="noopener">Smogon damage calculator</a> (MIT License)</td><td>The damage calc: 16 damage rolls, level 50, stat points</td></tr>
+          <tr><td>Move secondary effects (burn chance, stat drops…)</td><td>The open-source <a href="https://github.com/smogon/pokemon-showdown" rel="noopener">Pokémon Showdown</a> move data (MIT License)</td><td>The battle simulation</td></tr>
+          <tr><td>Tournament teams and results</td><td>Publicly posted event results collected by <a href="https://limitlesstcg.com/" rel="noopener">Limitless</a>, including the player usernames shown there (see the <a href="privacy.html#players">Privacy Policy</a>)</td><td>Popular teams, how they're brought, and what beat them</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">The app doesn't read, extract or change anything from the Pokémon Champions game or its servers. Opponents' sets are assumptions based on the statistics above, not information taken from the game.</p>
+
+    <h2>What's in the database</h2>
+    <div class="cards">
+      <div class="card"><h3>391 Pokémon</h3><p>Megas included, with base stats, types and usage in both formats.</p></div>
+      <div class="card"><h3>~152,000 matchups</h3><p>Every Pokémon vs every Pokémon, from the damage calc.</p></div>
+      <div class="card"><h3>~76,000 simulated matchups</h3><p>The same pairs, played out many times in the simulator.</p></div>
+      <div class="card"><h3>50 events · 3,430 teams</h3><p>Grouped into 25 popular team styles.</p></div>
+    </div>
+
+    <h2>How it's analysed</h2>
+    <ol class="steps">
+      <li>
+        <h3>Score every matchup</h3>
+        <p>For each of your Pokémon against each of theirs, the damage calc works out how many hits each side needs to KO the other, and who moves first. Speed, Tailwind, Trick Room, Choice Scarf, paralysis and priority moves all count.</p>
+        <div class="formula">score = (hits they need) − (hits you need)  ± 0.5 for moving first     (kept between −2 and +2)</div>
+        <p class="muted">The calc score is blended with the simulated win rate for the same pair.</p>
+      </li>
+      <li>
+        <h3>Guess which four they'll bring</h3>
+        <p>Popular Pokémon and Pokémon that do well against your team are more likely to be brought. Anything you've already seen in the battle counts as brought.</p>
+        <div class="formula">likelihood = usage weight (1× … 3×) × how well it does against your team</div>
+        <p class="muted">If their six match a popular tournament team, the real event data on how that team is brought takes over.</p>
+      </li>
+      <li>
+        <h3>Pick your four</h3>
+        <p>Each of your Pokémon gets a total against their likely picks, weighted by how likely each one is. The highest totals are brought. Ties go to the bigger damage difference, then to more wins.</p>
+      </li>
+      <li>
+        <h3>Choose the lead pair</h3>
+        <p>Every pair from your four is tried. A pair scores well when, for each of their Pokémon, at least one of your leads handles it. Pairs also get points for working together, such as Fake Out, Follow Me, Tailwind, Trick Room with a slow partner, or weather with a partner that uses it. Pairs lose points for problems, such as a spread move that hits the partner or two leads with the same weakness.</p>
+        <div class="formula">pair value = coverage + 0.25 × synergy × total weight</div>
+      </li>
+      <li>
+        <h3>Simulate the odds</h3>
+        <p>The simulator plays battles with random damage rolls, critical hits, accuracy and secondary effects. It plays 8 games for each of the 15 ways you can bring four against their six most likely brings. Then it plays 32 more for the top five. The final odds combine that win rate with the matchup scores and real event results. The formula also has a commentary term for scores taken from analysed video commentary. The data published right now contains no commentary, so that term is zero.</p>
+        <div class="formula">odds = sigmoid( logit(simulated win rate) + 0.12 × matchup + 3.0 × event counter edge + 0.15 × commentary )</div>
+      </li>
+    </ol>
+
+    <div class="note">These are estimates, not guarantees. Opponents' sets are assumed from usage statistics, and the damage calc ignores critical hits, Protect and redirection (the simulation plays those out). Use the picks as a starting point, then trust what you see in the battle.</div>
+  </section>
+
+  <!-- ============================== USING THE APP ============================== -->
+  <section class="page" id="page-using-the-app">
+    <h1>Using the app</h1>
+    <p class="lead">A full example: a sample team against a popular "Balance" team from tournaments. Click any screenshot, or tab to it and press Enter, to see it full size.</p>
+
+    <figure class="shot">
+      <img src="images/1-my-team.png" alt="Team Preview with the player's six Pokémon entered and the opponent's side still empty." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>1. Enter your team</strong>
+        <ul>
+          <li>Type in any of the six boxes under My Team. A list of matching Pokémon appears. Press Enter or Tab to pick one.</li>
+          <li>Type a held item in the small box, or leave it blank to use the most common item.</li>
+          <li>Click <em>Set</em> to change nature, stat points, ability and moves. Or click <em>Import team</em> to load a team you saved in the Team Builder.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/2-team-preview.png" alt="Team Preview after entering the opponent: L1, L2, B1 and B2 chips, a win odds line, a recognised team banner, and the How to beat it and Their likely lead panels." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>2. Enter their six and read the picks</strong>
+        <ul>
+          <li>As soon as their team is in, each of your Pokémon gets a chip: <span class="badge green">L1</span> <span class="badge green">L2</span> are your leads, <span class="badge green">B1</span> <span class="badge green">B2</span> go in the back, <span aria-hidden="true" class="badge orange">–</span> is benched and <span aria-hidden="true" class="badge red">✕</span> should stay home.</li>
+          <li>The green lines sum it up: the leads, the back two, why the leads work together, and the simulated win odds.</li>
+          <li>On their side, a star marks the four they'll most likely bring. A gold banner appears when their six match a popular tournament team.</li>
+          <li><em>How to beat it</em> lists what has done well against that team and the best bring. <em>Their likely lead</em> shows their most likely opening pairs.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/3-on-the-field.png" alt="The field strip during a battle: two Pokémon on each side, the speed order, and four live damage calcs between them." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>3. Follow the battle on the field strip</strong>
+        <ul>
+          <li>Click <em>Send in</em> when a Pokémon comes out, and <em>Switch out</em> when it leaves. You can also click it in the strip at the top.</li>
+          <li>The middle of the strip shows the speed order and the four on-field matchups, with OHKO / 2HKO / 3HKO chances both ways. Click one to open it on the Damage Calc tab.</li>
+          <li>Anything they send in counts as brought, so the predictions sharpen as the battle goes on.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/9-odds.png" alt="The Odds window listing all 15 ways to bring four, with odds, plus the opponent's most likely brings and the best lead pairs." loading="lazy" width="968" height="704">
+      <figcaption>
+        <strong>4. Compare every option with Odds</strong>
+        <ul>
+          <li>Click <em>Odds</em> next to My Team to see all 15 ways to bring four, ranked by estimated odds.</li>
+          <li>Below the table are their most likely brings and the best lead pairs for your top choice.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/4-damage-calc.png" alt="The Damage Calc tab: the field settings and the four on-field matchups at the top, a 6 by 6 grid of green, brown and red boxes, and details and live HP, status and boosts for one matchup on the right." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>5. Check any matchup on Damage Calc</strong>
+        <ul>
+          <li>The top follows the Pokémon on the field. Below it, each box shows your best move against them (top) and their best move against you (bottom).</li>
+          <li>Green means you win that exchange, red means they do, and brown is even.</li>
+          <li>Click a box for every move with its KO chances. Focus Sash, Sturdy, Sitrus Berry, Leftovers, weather and terrain are included.</li>
+          <li>Set live HP, status and stat boosts as the battle goes on. The field bar at the top sets weather, terrain, Trick Room, Tailwind and screens.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/5-core-builder.png" alt="The Team Builder's Core builder tab: Kingambit and Sneasler entered as the core, and a ranked list of partners with their fit score, usage, reasons and Add buttons. My six full sets are listed on the left." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>6. Build a team around a core</strong>
+        <ul>
+          <li>On the Team Builder tab, open the <em>Core builder</em> tab and enter the two Pokémon your team is built around.</li>
+          <li>Partners are ranked by how often they appear with that core, usage, the weaknesses they cover, and the type cores they complete. Each row says why.</li>
+          <li><em>Add</em> puts one on your team. <em>Build the other 4</em> fills every empty slot with the best fits.</li>
+          <li>Your six full sets stay on the left. Click <em>Edit</em> on one to change its moves, nature or stat points.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/6-overview.png" alt="The Team Builder's Overview: a team grade of A, 89.1 out of 100, nine graded categories such as Type matchups, Move quality and Speed profile, and Stacked weaknesses and Coverage gaps panels below." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>7. Grade the whole team</strong>
+        <ul>
+          <li>The Team Builder opens on the <em>Overview</em>: a letter grade and a score out of 100, plus pairs on your team that are also played together on real event teams.</li>
+          <li>Nine categories are graded: type matchups, move quality, meta matchups, utility, team synergy, build details, power and bulk, archetype readiness and speed profile. Click one to open the tab behind it.</li>
+          <li>Below are your stacked weaknesses, coverage gaps and a VGC checklist (Fake Out, Protect, speed control, Intimidate, redirection, weather, terrain).</li>
+          <li>The other tabs go deeper: <em>Defense</em>, <em>Offense</em>, <em>Team</em>, <em>Archetypes</em>, <em>Meta</em> and <em>Speed</em>.</li>
+          <li>You can export your team as a Showdown paste. Saving teams and importing pastes need a free account (<em>Sign in</em>, top right).</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/8-data.png" alt="The Data tab's Meta picks: cards for the most used Pokémon in Doubles, starting with Sneasler, Rillaboom and Incineroar, each showing types, usage, item, nature, stat bars, abilities, moves and common teammates." loading="lazy" width="1280" height="1010">
+      <figcaption>
+        <strong>8. Study the meta on the Data tab</strong>
+        <ul>
+          <li><em>Meta picks</em> shows the most used Pokémon (top 12, 24 or 48, in Doubles or Singles) as cards with their most used set.</li>
+          <li>Each card shows types and usage, item and nature, stat bars with stat points and level-50 stats, abilities, moves with their usage, and common teammates.</li>
+          <li>Search for any Pokémon (for example "chomp"). <em>Add to my team</em>, <em>Edit set</em> and <em>Damage calc</em> act on that Pokémon.</li>
+          <li><em>Tables</em> still has every raw table, which you can edit. Edits are kept when new data arrives. <em>Check for data update</em> fetches the newest data without restarting.</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <p class="muted small">Click <em>Mega</em> to switch between a Pokémon's Mega and base forms. <em>New battle</em> resets everything except your team, and <em>Clear opponent</em> clears only their side.</p>
+  </section>
+
+  <!-- ============================== ABOUT ============================== -->
+  <section class="page" id="page-about">
+    <h1>About the project</h1>
+    <p class="lead">Champions Helper is a free, non-commercial project built to take the guesswork out of team preview in Pokémon Champions.</p>
+    <p>At team preview, players see the opponent's six and have only seconds to guess which four will come out and which of their own to bring. Champions Helper started as a way to answer that question with data instead of instinct: a list of matchups, then a spreadsheet, and finally this app.</p>
+    <p>The project brings together several pieces that each explain something about the game. A ported damage calculator shows why some matchups that look even really aren't. A battle simulator plays out speed, spread moves and lead pairs. Real tournament results show which teams people actually bring, rather than which ones are assumed to be popular.</p>
+    <p>The app is free and has no ads. Bug reports and feedback on picks that look wrong help improve it.</p>
+  </section>
+
+  <!-- ============================== LEGAL ============================== -->
+  <section class="page" id="page-legal">
+    <h1>Legal &amp; credits</h1>
+
+    <h2>Not affiliated</h2>
+    <p>Champions Helper is an unofficial, free, fan-made tool. It is not affiliated with, endorsed, sponsored or approved by Nintendo, Creatures Inc., GAME FREAK inc., The Pokémon Company, The Pokémon Company International, Smogon University, Pokémon Showdown or Limitless.</p>
+    <p>Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc. Pokémon Champions is a product of The Pokémon Company. Names are used here only to describe what the tool works with. All other trademarks belong to their owners.</p>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not connect to, read from, modify or automate the Pokémon Champions game, its servers or any player account.</li>
+      <li>By default, the only thing it connects to is this project's own data server, to check for and download new data. If you create an optional account, your username, protected password and saved teams are kept on that same server. Two other optional features, your own Cloudflare Worker and a remote odds service, connect only to servers you set up and enter yourself. See the <a href="privacy.html">Privacy Policy</a> for exactly what is sent.</li>
+      <li>It is not sold, and this site carries no ads or sponsorships.</li>
+    </ul>
+    <p>Please use it in line with the <a href="https://web-view.app.pokemonchampions.jp/docs/terms/0/1/index.html?lng=20" rel="noopener">Pokémon Champions Terms of Use</a> and the rules of any event you play in.</p>
+
+    <h2>Open-source credits</h2>
+    <p>The damage calculator is a Python port of the <a href="https://github.com/smogon/damage-calc" rel="noopener">Smogon damage calculator</a>, Copyright © 2013-2025 Honko and other contributors. Move effect data comes from <a href="https://github.com/smogon/pokemon-showdown" rel="noopener">Pokémon Showdown</a>, Copyright © 2011-2026 Guangcong Luo and other contributors. Both are used under the MIT License. The full license texts are in <a href="LICENSES.txt">LICENSES.txt</a>.</p>
+    <p>Headings use the <a href="https://github.com/googlefonts/Exo-2.0" rel="noopener">Exo 2</a> font, Copyright 2013 The Exo 2 Project Authors, under the SIL Open Font License (<a href="fonts/OFL.txt">OFL.txt</a>).</p>
+    <p>Usage statistics come from <a href="https://www.smogon.com/stats/" rel="noopener">Smogon's public usage stats</a>. Tournament results were collected by <a href="https://limitlesstcg.com/" rel="noopener">Limitless</a>. Thank you to both communities for publishing them.</p>
+
+    <h2>Policies</h2>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a>: what the website and the app collect (very little) and your rights.</li>
+      <li><a href="terms.html">Terms &amp; Conditions</a>: the rules for using the app and this site.</li>
+      <li><a href="cookies.html">Cookie Policy</a>: this site sets no cookies, so there is no cookie banner.</li>
+      <li><a href="refunds.html">Refund Policy</a>: the app is free and nothing is sold.</li>
+    </ul>
+
+    <h2>Accessibility</h2>
+    <p>This site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. Every page works with a keyboard alone, every screenshot has a text description, text colours have been checked for contrast, and there is a "Skip to main content" link. The app itself has not been tested with screen readers. If anything here is hard to use, please report it to <strong>[contact email]</strong> so it can be fixed or the information provided another way.</p>
+
+    <h2>No warranty</h2>
+    <p>The app is provided "as is", without any warranty. Its picks and odds are estimates and may be wrong. Use them at your own risk.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <p>Champions Helper is an unofficial fan-made tool and is not affiliated with or endorsed by Nintendo, Creatures Inc., GAME FREAK inc., The Pokémon Company or Smogon. Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc.</p>
+    <nav aria-label="Policies"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a> <a href="cookies.html">Cookie Policy</a> <a href="refunds.html">Refund Policy</a> <a href="index.html#legal">Legal &amp; credits</a> <a href="LICENSES.txt">Third-party licenses</a></nav>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot" hidden>
+  <button type="button" class="lightbox-close">Close full-size view</button>
+  <img alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
