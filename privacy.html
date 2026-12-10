@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Champions Team Planner</title>
+  <meta name="description" content="What the Champions Team Planner website and app collect, why, and your rights.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">Champions Team Planner <small>REG M-D</small> <span>unofficial fan-made tool</span></a>
+    <nav aria-label="Sections">
+      <a class="tab" href="index.html#download">Download</a>
+      <a class="tab" href="index.html#how-it-works">Data &amp; analysis</a>
+      <a class="tab" href="index.html#using-the-app">Using the app</a>
+      <a class="tab" href="index.html#about">About</a>
+      <a class="tab" href="index.html#legal">Legal &amp; credits</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <article class="policy">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective 9 December 2026. Last updated 9 December 2026.</p>
+
+    <p>This policy explains what information the Champions Team Planner website and desktop app (together, "the Service") collect, why, and what choices you have. In this policy, "we", "us" and "our" refer to the Champions Team Planner project.</p>
+    <div class="note"><strong>Short version:</strong> this website has no cookies, no analytics, no ads, no forms and no third-party embeds. The app works without an account and has no telemetry or crash reporting. The only personal data involved is the IP address that any internet connection reveals, a username and saved teams if an account is created, an email address if someone writes to the project, and the public usernames of tournament players that appear in the app's data.</div>
+
+    <div class="note"><strong>Summary:</strong> the website uses no cookies, analytics, advertising, forms or third-party embeds. The app has no accounts, telemetry or crash reporting. The only personal data involved is the IP address revealed by any internet connection, the email address of anyone who chooses to contact the project, and the public usernames of tournament players included in the app's data.</div>
+
+    <h2>1. The website</h2>
+    <ul>
+      <li><strong>No cookies or similar storage.</strong> The website does not set cookies and does not use localStorage, sessionStorage or tracking pixels. See the <a href="cookies.html">Cookie Policy</a>.</li>
+      <li><strong>No analytics or advertising.</strong> The website does not use Google Analytics or any other analytics, tag manager, advertising or social-media script.</li>
+      <li><strong>No third-party embeds.</strong> No videos, maps, widgets or comment boxes are embedded. Fonts, images and scripts are served from the website itself, not from Google Fonts or a CDN.</li>
+      <li><strong>No forms.</strong> The website has no contact, sign-up or newsletter forms (see section 7).</li>
+      <li><strong>Hosting logs.</strong> The website and its downloads are hosted by <strong>GitHub Pages</strong>, a service of GitHub, Inc. (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>). GitHub Pages does not set cookies. As with any web host, it automatically receives your IP address, the page or file requested, the date and time, your browser's user-agent string and the referring page, in order to deliver the website and protect it from abuse. These logs are kept under the host's own privacy policy and are not used to identify or profile visitors.</li>
+    </ul>
+    <p>Links to other websites (Smogon, GitHub, Limitless, the Pokémon Champions Terms of Use) are ordinary links. No information is sent to those websites unless you follow a link, after which their own privacy policies apply.</p>
+
+    <h2>2. The app (Windows and Mac)</h2>
+    <h3>Data updates (on by default)</h3>
+    <p>Each time the app starts, and when <em>Check for data update</em> is selected, the app contacts the project's data server at <code>champions-team-planner.nateaiemail324.workers.dev</code>, which runs on Cloudflare Workers. If newer data is available, the app downloads it.</p>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only">What a data update request contains</caption>
+        <thead><tr><th scope="col">Sent</th><th scope="col">Not sent</th></tr></thead>
+        <tbody><tr>
+          <td>Your IP address (revealed by every internet request)<br>The app's name and version, as the user agent <code>ChampionsTeamPlanner/1.0</code><br>A fixed access key built into the app, identical in every copy and not linked to any user<br>The name of the data file requested</td>
+          <td>Your name, email address or any account details<br>Your teams, battles or edits<br>Any information from the Pokémon Champions game<br>Any device ID, advertising ID or tracking cookie</td>
+        </tr></tbody>
+      </table>
+    </div>
+    <p>The data server does not record or store information about these requests; it only serves the published data files. Cloudflare, which operates the server infrastructure, processes the requests and may keep short-term logs and aggregate statistics under the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a>. To prevent the app from making any connection, run it offline; it will use the data built into it.</p>
+
+    <h3>Data stored on your computer</h3>
+    <p>The app stores its database, saved teams, edits and settings in the <code>Documents\Champions Team Planner</code> folder (<code>Documents/Champions Team Planner</code> on Mac) on your computer. This information is not sent to the project. Deleting that folder removes it.</p>
+
+    <h3 id="accounts">Optional: an account (only if you sign up)</h3>
+    <p>The app works fully without an account. An account is needed only to save teams and import Showdown pastes. If you click <em>Sign in</em> and create one, the app connects to the project's data server, which keeps:</p>
+    <ul>
+      <li><strong>Your username.</strong> It is 3 to 32 letters, numbers, dots, dashes or underscores. Please do not use your real name or email address.</li>
+      <li><strong>Your password, protected.</strong> It is stored only as a salted PBKDF2-SHA256 hash, never as typed. Nobody, including the project, can read it back.</li>
+      <li><strong>Up to 5 saved teams:</strong> each team's name, Pokémon, items and sets, and when it was last changed.</li>
+      <li><strong>Sign-in records:</strong> when the account was created, one record per signed-in copy of the app (only a SHA-256 fingerprint of its sign-in token, which expires after 90 days), and the number of consecutive wrong passwords, with a short lockout after too many.</li>
+    </ul>
+    <p>The account system does not ask for or store an email address or real name, and its code does not record IP addresses. Cloudflare still sees the connection, as described above. On your computer, the app keeps the sign-in token in <code>account.json</code> in the folder above, never the password. A freshly downloaded copy of the app starts signed out.</p>
+    <p><strong>Purpose:</strong> to keep your saved teams and let you use them on any computer. This is the service requested when signing up (Article 6(1)(b) GDPR). <strong>Who can see it:</strong> only you, through your signed-in app. Other users cannot see your account or teams. The server's operator can technically see usernames and saved teams but never passwords, and looks at them only to fix problems or answer requests. <strong>Retention:</strong> until deletion is requested. Signing out ends that copy's session. <strong>Deletion:</strong> the app does not yet have a delete button, so send your username to <strong>[contact email]</strong> and the account and all its teams will be deleted. Proof that the account is yours may be requested first.</p>
+
+    <h3>Optional: your own Cloudflare Worker (off by default)</h3>
+    <p>In <em>Data tab → Cloud…</em> a user can enter the address and secret token of a Cloudflare Worker set up in their own Cloudflare account, for example to back up the database there. The app stores the address and token in <code>cloud.json</code> in the folder above and sends that data only to the server entered. The operator of that server is responsible for what it stores.</p>
+
+    <h3>Remote odds service (optional, off by default)</h3>
+    <p>If an odds service address is entered (in the same settings window, or with the <code>TEAM_PLANNER_ODDS_URL</code> environment variable), the app sends the matchup being calculated to that address: both teams and their sets, the data version in use, and the service key if one was entered. This feature is off unless configured, and data is sent only to the address chosen.</p>
+
+    <h3>No telemetry</h3>
+    <p>The app contains no analytics, usage tracking, crash reporting, advertising or in-app purchases.</p>
+
+    <h2 id="players">3. Tournament players in the app's data</h2>
+    <p>The app's database includes results of public tournaments collected from <a href="https://limitlesstcg.com/" rel="noopener">Limitless</a>. For each team, this includes the <strong>username the player used on Limitless</strong>, the Pokémon registered and the results achieved. Because this information was not collected directly from players, this section serves as the notice required by Article 14 GDPR.</p>
+    <ul>
+      <li><strong>Purpose:</strong> to identify which teams are popular, how they are played and what counters them.</li>
+      <li><strong>Legal basis:</strong> legitimate interests (Article 6(1)(f) GDPR) in providing free strategy statistics, using only information already made public by players or tournament organisers.</li>
+      <li><strong>Source:</strong> public tournament pages on Limitless.</li>
+      <li><strong>Recipients:</strong> anyone who uses the app, through its Data tab.</li>
+      <li><strong>Retention:</strong> for as long as the tournament remains relevant to the current game rules.</li>
+      <li><strong>Removal:</strong> players who want their username removed can request this at <strong>[Natelee@champtionshelper.coml]</strong>. The username will be removed or replaced in the next published data update, and the request will be confirmed once complete.</li>
+    </ul>
+
+    <h2>4. Contacting the project</h2>
+    <p>If you email the project, we receive your email address and the contents of your message. This information is used only to read and respond to your message (legitimate interests, Article 6(1)(f) GDPR). It is not added to any mailing list, and correspondence is deleted within 12 months after it ends unless it must be kept longer to handle a legal claim. Please do not send sensitive personal information.</p>
+
+    <h2>5. Sharing and international transfers</h2>
+    <p>We do not sell, rent or trade personal data, and do not share it for advertising. "Sell" and "share" have the meanings used in California privacy law. The only other parties involved are the service providers that operate the infrastructure: GitHub, Inc. (website hosting through GitHub Pages), Cloudflare, Inc. (data server and accounts), and the email provider used for correspondence. Data is disclosed to authorities only where required by law.</p>
+    <p><strong>International transfers:</strong> these providers may process data in the United States and other countries, relying on their own transfer safeguards such as the EU-US Data Privacy Framework or the European Commission's Standard Contractual Clauses.</p>
+
+    <h2>6. Forms and consent</h2>
+    <p>The website has no forms and collects nothing you type. If a form is added in the future, this policy will be updated before it goes live, and the form will:</p>
+    <ul>
+      <li>state next to the form what the information is used for, with a link to this policy;</li>
+      <li>ask only for the information needed to respond;</li>
+      <li>use an <em>unticked</em> checkbox for any separate consent, such as receiving update emails, and never make that consent a condition of submitting the form;</li>
+      <li>be fully usable by keyboard, with visible labels on every field;</li>
+      <li>be accompanied by a disclosure in this policy of any third-party service that receives the form data.</li>
+    </ul>
+
+    <h2>7. Children</h2>
+    <p>The Service is not directed at children under 13, and personal information is not knowingly collected from them. Children under 13 should not create an account. The only data processed automatically is the technical connection data described above, used solely to deliver the website and data updates. A parent or guardian who believes their child has created an account or sent the project an email can request its deletion.</p>
+
+    <h2>8. Security</h2>
+    <p>The website and data server are served over HTTPS. Data downloads are verified against a SHA-256 checksum before the app uses them. Account passwords are stored only as salted hashes, and repeated wrong passwords lock the account for a short time.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new "last updated" date. Significant changes will also be noted on the Download page.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="inner">
+    <p>Champions Team Planner is an unofficial fan-made tool and is not affiliated with or endorsed by Nintendo, Creatures Inc., GAME FREAK inc., The Pokémon Company or Smogon. Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc.</p>
+    <nav aria-label="Policies"><a href="privacy.html" aria-current="page">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a> <a href="cookies.html">Cookie Policy</a> <a href="refunds.html">Refund Policy</a> <a href="index.html#legal">Legal &amp; credits</a> <a href="LICENSES.txt">Third-party licenses</a></nav>
+  </div>
+</footer>
+</body>
+</html>
