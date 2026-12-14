@@ -1,41 +1,41 @@
-/* Colors and fonts match the app (planner/theme.py): deep navy, blue-grey card borders, gold accent */
+/* Colors and fonts match the app V2.7 (planner/theme.py, "Pokédex Red"): warm graphite, Pokédex red accent, Pokédex blue second colour */
 @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
-
+ 
 :root {
-  --bg: #0b1020;
-  --panel: #111833;
-  --slot: #172042;
-  --border: #26305a;
-  --input: #0d1328;
-  --text: #e8ecf5;
-  --text-soft: #c8cedb;
-  --muted: #8b93ad;
-  --btn: #1b2549;
-  --btn-hover: #27346a;
-  --accent: #fbbf24;
-  --accent-hover: #f5c451;
-  --accent-text: #070b1a;
-  --bring: #1d7a4c;
-  --neutral: #a1660f;
-  --leave: #9b2f3f;
-  --chip-bench: #facc15;
-  --chip-leave: #dc2626;
-  --good-text: #34d399;
-  --bad-text: #f87171;
-  --cell-good: #1d5c3d;
-  --cell-even: #6b4a14;
-  --cell-bad: #6e2633;
-  --gold: #fbbf24;
-  --mega: #1e3a8a;
-  --field: #2563eb;
+  --bg: #110c0d;
+  --panel: #1b1416;
+  --slot: #251c1f;
+  --border: #3a2b2f;
+  --input: #0f0a0b;
+  --text: #f6eeec;
+  --text-soft: #dacbc8;
+  --muted: #a5928f;
+  --btn: #2e2326;
+  --btn-hover: #3f2f33;
+  --accent: #e53935;
+  --accent-hover: #ef5350;
+  --accent-text: #ffffff;
+  --bring: #2e7d32;
+  --neutral: #b26a00;
+  --leave: #a12a2a;
+  --chip-bench: #ffcb05;
+  --chip-leave: #e53935;
+  --good-text: #5ee08a;
+  --bad-text: #ff6b6b;
+  --cell-good: #235c34;
+  --cell-even: #6e4d12;
+  --cell-bad: #702525;
+  --gold: #e53935;
+  --mega: #3d5afe;
+  --field: #2a75bb;
   --radius: 6px;
 }
-
+ 
 * { box-sizing: border-box; }
-
-
-
+ 
+ 
+ 
 body {
   margin: 0;
   background: var(--bg);
@@ -44,17 +44,17 @@ body {
   font-size: 16px;
   line-height: 1.55;
 }
-
-a { color: #8fb4ff; }
-a:hover { color: #b7cdff; }
-
+ 
+a { color: #64a8ff; }
+a:hover { color: #9cc8ff; }
+ 
 code {
   background: var(--slot);
   border-radius: 4px;
   padding: 1px 5px;
   font-size: 0.92em;
 }
-
+ 
 /* ---- Header and tabs (same look as the app's tab buttons) ---- */
 header {
   position: sticky;
@@ -63,7 +63,7 @@ header {
   background: var(--bg);
   border-bottom: 1px solid var(--slot);
 }
-
+ 
 .bar {
   max-width: 1120px;
   margin: 0 auto;
@@ -73,7 +73,7 @@ header {
   align-items: center;
   gap: 10px 18px;
 }
-
+ 
 .brand {
   font-weight: 700;
   font-size: 18px;
@@ -82,9 +82,9 @@ header {
   text-decoration: none;
 }
 .brand span { color: var(--muted); font-weight: 400; font-size: 14px; margin-left: 6px; }
-
+ 
 nav { display: flex; flex-wrap: wrap; gap: 6px; }
-
+ 
 .tab {
   background: var(--btn);
   color: var(--text);
@@ -99,15 +99,15 @@ nav { display: flex; flex-wrap: wrap; gap: 6px; }
 }
 .tab:hover { background: var(--btn-hover); color: var(--text); }
 .tab[aria-current="page"] { background: var(--tab-active); }
-
+ 
 /* ---- Pages ---- */
 main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 40px; }
-
+ 
 .js section.page { display: none; }
 .js section.page.active { display: block; }
 section.page + section.page { margin-top: 48px; }
 .js section.page + section.page { margin-top: 0; }
-
+ 
 h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
 h2 { font-size: 24px; margin: 36px 0 10px; }
 h3 { font-size: 18px; margin: 24px 0 6px; }
@@ -115,13 +115,13 @@ p { margin: 0 0 12px; }
 .lead { font-size: 18px; color: var(--muted); max-width: 760px; }
 .muted { color: var(--muted); }
 .small { font-size: 14px; }
-
+ 
 .panel {
   background: var(--panel);
   border-radius: var(--radius);
   padding: 18px 20px;
 }
-
+ 
 /* ---- Download hero ---- */
 .hero {
   display: grid;
@@ -130,7 +130,7 @@ p { margin: 0 0 12px; }
   align-items: center;
 }
 .hero img { width: 100%; height: auto; cursor: zoom-in; border-radius: var(--radius); border: 1px solid var(--slot); }
-
+ 
 .download {
   display: inline-flex;
   flex-direction: column;
@@ -143,9 +143,9 @@ p { margin: 0 0 12px; }
   font-weight: 700;
   font-size: 20px;
 }
-.download:hover { background: #36b25a; color: #fff; }
+.download:hover { background: #43a047; color: #fff; }
 .download small { font-weight: 400; font-size: 13px; opacity: 0.9; }
-
+ 
 .note {
   border-left: 4px solid var(--gold);
   background: var(--panel);
@@ -154,7 +154,7 @@ p { margin: 0 0 12px; }
   margin: 16px 0;
   font-size: 15px;
 }
-
+ 
 /* Feature cards use the app's pick colors as an accent stripe */
 .cards {
   display: grid;
@@ -176,7 +176,7 @@ p { margin: 0 0 12px; }
 .card.gold { border-top-color: var(--gold); }
 .card.blue { border-top-color: var(--field); }
 .card.purple { border-top-color: var(--mega); }
-
+ 
 /* Badges like the app's LEAD / BACK / BENCH / LEAVE labels */
 .badge {
   display: inline-block;
@@ -190,7 +190,7 @@ p { margin: 0 0 12px; }
 .badge.green { background: var(--bring); }
 .badge.orange { background: var(--neutral); }
 .badge.red { background: var(--leave); }
-
+ 
 /* ---- Tables ---- */
 table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 15px; }
 th, td { text-align: left; padding: 9px 12px; vertical-align: top; }
@@ -198,7 +198,7 @@ th { background: var(--slot); font-weight: 700; }
 tr:nth-child(even) td { background: rgba(255, 255, 255, 0.025); }
 td { border-bottom: 1px solid var(--slot); }
 .table-wrap { overflow-x: auto; background: var(--panel); border-radius: var(--radius); }
-
+ 
 /* ---- Formulas ---- */
 .formula {
   background: var(--slot);
@@ -210,7 +210,7 @@ td { border-bottom: 1px solid var(--slot); }
   white-space: pre;
   margin: 8px 0 12px;
 }
-
+ 
 /* ---- Pipeline steps ---- */
 ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 12px 0; }
 ol.steps > li {
@@ -236,7 +236,7 @@ ol.steps > li::before {
 }
 ol.steps > li h3 { margin: 0 0 4px; font-size: 17px; }
 ol.steps > li p:last-child { margin-bottom: 0; }
-
+ 
 /* ---- Screenshots ---- */
 figure.shot { margin: 0 0 34px; }
 figure.shot img {
@@ -250,7 +250,7 @@ figure.shot img {
 figure.shot figcaption { margin-top: 10px; }
 figure.shot figcaption strong { font-size: 18px; display: block; margin-bottom: 2px; }
 figure.shot ul { margin: 6px 0 0; padding-left: 20px; color: var(--muted); }
-
+ 
 .lightbox {
   position: fixed;
   inset: 0;
@@ -262,9 +262,9 @@ figure.shot ul { margin: 6px 0 0; padding-left: 20px; color: var(--muted); }
   padding: 20px;
   cursor: zoom-out;
 }
-
+ 
 .lightbox img { max-width: 100%; max-height: 100%; border-radius: var(--radius); }
-
+ 
 /* ---- About ---- */
 .about { display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; }
 .avatar {
@@ -280,7 +280,7 @@ figure.shot ul { margin: 6px 0 0; padding-left: 20px; color: var(--muted); }
   font-weight: 700;
   color: var(--muted);
 }
-
+ 
 /* ---- Footer ---- */
 footer {
   border-top: 1px solid var(--slot);
@@ -289,14 +289,14 @@ footer {
 }
 footer .inner { max-width: 1120px; margin: 0 auto; padding: 20px; }
 footer p { margin: 0 0 8px; }
-
+ 
 @media (max-width: 820px) {
   h1 { font-size: 28px; }
   .hero, .about { grid-template-columns: 1fr; }
   .avatar { width: 140px; height: 140px; font-size: 44px; }
 }
-
-
+ 
+ 
 /* ---- New look (matches the app's 2.2 theme) ---- */
 h1, h2, h3, .brand { font-family: "Exo 2", "Segoe UI", system-ui, sans-serif; }
 a { color: var(--accent); }
@@ -304,12 +304,12 @@ a:hover { color: var(--accent-hover); }
 code { background: var(--input); border: 1px solid var(--border); }
 header { border-bottom-color: var(--border); }
 .brand small { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: 0.04em; margin-left: 8px; }
-
+ 
 /* tabs: plain text, the open one gold with a gold line under it, like the app */
 .tab { background: transparent; color: var(--text-soft); padding: 7px 10px; border-bottom: 2px solid transparent; border-radius: 0; font-size: 15px; }
 .tab:hover { background: transparent; color: var(--text); }
 .tab[aria-current="page"] { background: transparent; color: var(--accent); border-bottom-color: var(--accent); }
-
+ 
 .panel, .card, .note, ol.steps > li, .table-wrap { border: 1px solid var(--border); }
 .card { border-top-width: 4px; }
 .card.green { border-top-color: var(--good-text); }
@@ -317,26 +317,26 @@ header { border-bottom-color: var(--border); }
 .card.red { border-top-color: var(--bad-text); }
 .card.gold { border-top-color: var(--accent); }
 .card.blue { border-top-color: var(--field); }
-.card.purple { border-top-color: #6d8bff; }
+.card.purple { border-top-color: #536dfe; }
 .note { border-left: 4px solid var(--accent); }
 th { background: var(--slot); }
 td { border-bottom-color: var(--border); }
 .formula { background: var(--input); border: 1px solid var(--border); }
 ol.steps > li::before { background: var(--accent); color: var(--accent-text); }
-
+ 
 /* the main button is gold, like "New battle" */
 .download { background: var(--accent); color: var(--accent-text); }
 .download:hover { background: var(--accent-hover); color: var(--accent-text); }
-
+ 
 /* L1 / B1 chips: green = bring, yellow = bench, red = leave */
 .badge.green { background: var(--bring); color: #fff; }
-.badge.orange { background: var(--chip-bench); color: var(--accent-text); }
+.badge.orange { background: var(--chip-bench); color: var(--bg); }
 .badge.red { background: var(--chip-leave); color: #fff; }
-
+ 
 figure.shot img, .hero img { border-color: var(--border); }
 .avatar { background: var(--panel); border-color: var(--accent); }
 footer { border-top-color: var(--border); }
-
+ 
 /* ---- Accessibility ---- */
 .skip-link {
   position: absolute; left: 12px; top: -60px; z-index: 100;
@@ -356,11 +356,11 @@ h1:focus { outline: none; }
 h1:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 main { scroll-margin-top: 80px; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
-
+ 
 /* screenshots are wrapped in a button by script.js so they open by keyboard too */
 button.zoom { display: block; width: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; font: inherit; color: inherit; }
 figure.shot button.zoom img, .hero button.zoom img { display: block; }
-
+ 
 .lightbox:not([hidden]) { display: flex; }
 .lightbox img { cursor: zoom-out; }
 .lightbox-close {
@@ -371,7 +371,7 @@ figure.shot button.zoom img, .hero button.zoom img { display: block; }
 }
 .lightbox-close:hover { background: var(--accent-hover); }
 .no-scroll { overflow: hidden; }
-
+ 
 /* ---- Policy pages ---- */
 .policy { max-width: 820px; }
 .policy h2 { font-size: 22px; margin-top: 32px; }
@@ -382,7 +382,7 @@ figure.shot button.zoom img, .hero button.zoom img { display: block; }
 footer nav { gap: 4px 14px; }
 footer nav a { color: var(--text-soft); }
 footer nav a:hover { color: var(--accent); }
-
+ 
 /* two download buttons side by side; Mac is the outlined one */
 .downloads { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 10px; }
 .downloads .download { margin: 0; }
